@@ -1,0 +1,5 @@
+1. Activar la autenticación en dos pasos para los usuarios.
+2. Mantener el software y las aplicaciones actualizadas.
+3. Evitar publicar datos personales de los participantes.
+4. Supervisar y registrar los accesos al sistema.
+5. Capacitar a los usuarios sobre riesgos de seguridad digital.
